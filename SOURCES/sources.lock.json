@@ -1,0 +1,102 @@
+{
+  "counts": {
+    "patches": 4,
+    "sources": 2,
+    "total": 6
+  },
+  "items": [
+    {
+      "dst_name": "opensc-0.26.1.tar.gz",
+      "gost12": "687c4a4eb17397f276b11619b3d906d503dffc81e5db530a2aa14941b06aa833",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "opensc-0.26.1.tar.gz",
+      "remote_url": "https://github.com/OpenSC/OpenSC/releases/download/0.26.1/opensc-0.26.1.tar.gz",
+      "sha256": "f16291a031d86e570394762e9f35eaf2fcbc2337a49910f3feae42d54e1688cb",
+      "size": 2416935,
+      "token": "https://github.com/OpenSC/OpenSC/releases/download/0.26.1/opensc-0.26.1.tar.gz",
+      "wanted": "opensc-0.26.1.tar.gz"
+    },
+    {
+      "dst_name": "opensc.module",
+      "gost12": "dc18cb5d6274c29150b1eca5d755f659cf41c3f0c38fbccdca0dfa22792c26d3",
+      "index": 1,
+      "kind": "Source",
+      "pool_path": "opensc.module",
+      "remote_url": "https://src.fedoraproject.org/rpms/opensc/raw/rawhide/f/opensc.module",
+      "sha256": "0dee4b20c6ccae90f01c4b9fc503971f9f963a01a91de3a9da29f9a62a4cbfe1",
+      "size": 416,
+      "token": "https://src.fedoraproject.org/rpms/opensc/raw/rawhide/f/opensc.module",
+      "wanted": "opensc.module"
+    },
+    {
+      "dst_name": "opensc-0.19.0-pinpad.patch",
+      "gost12": "ca499a852be41a193fed451e2819ab2952e9e4da9adce48e4b9838258138055a",
+      "index": 1,
+      "kind": "Patch",
+      "pool_path": "opensc-0.19.0-pinpad.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/opensc/raw/rawhide/f/opensc-0.19.0-pinpad.patch",
+      "sha256": "f0046bf447c48441ff3b863d08485e2ad893de85aca9c2d0c49d823c421ce6d4",
+      "size": 370,
+      "token": "https://src.fedoraproject.org/rpms/opensc/raw/rawhide/f/opensc-0.19.0-pinpad.patch",
+      "wanted": "opensc-0.19.0-pinpad.patch"
+    },
+    {
+      "dst_name": "opensc-0.22.0-file-cache.patch",
+      "gost12": "1f9ff982bef3c94ffbb39def7e7c2d49c0b9e30606e7da4e88841bfc672b625b",
+      "index": 8,
+      "kind": "Patch",
+      "pool_path": "opensc-0.22.0-file-cache.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/opensc/raw/rawhide/f/opensc-0.22.0-file-cache.patch",
+      "sha256": "c151459d72305bfe11a18d40ab21c088363fd8744bc70cb89561a5c73ba83265",
+      "size": 495,
+      "token": "https://src.fedoraproject.org/rpms/opensc/raw/rawhide/f/opensc-0.22.0-file-cache.patch",
+      "wanted": "opensc-0.22.0-file-cache.patch"
+    },
+    {
+      "dst_name": "opensc-0.26.1-compiler.patch",
+      "gost12": "6caf3ce9458c7460ba5fa3c4c2a4519b940578df31c8ae1d81c3d2585c5183f5",
+      "index": 9,
+      "kind": "Patch",
+      "pool_path": "opensc-0.26.1-compiler.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/opensc/raw/rawhide/f/opensc-0.26.1-compiler.patch",
+      "sha256": "79f6235412e930f2c615c1c55c86cf7451455c1465d768a2481109584e8a0ab5",
+      "size": 23086,
+      "token": "https://src.fedoraproject.org/rpms/opensc/raw/rawhide/f/opensc-0.26.1-compiler.patch",
+      "wanted": "opensc-0.26.1-compiler.patch"
+    },
+    {
+      "dst_name": "opensc-0.26.1-bash-completion.patch",
+      "gost12": "17d93b1eee1c5b628fc5e3fe431cd350470f6a35105bb520979cdbe4a7f58007",
+      "index": 10,
+      "kind": "Patch",
+      "pool_path": "opensc-0.26.1-bash-completion.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/opensc/raw/rawhide/f/opensc-0.26.1-bash-completion.patch",
+      "sha256": "e5db97da427572e778f01fdb440ea08e9b89bd15f707b1d31f32a9349249ee33",
+      "size": 919,
+      "token": "https://src.fedoraproject.org/rpms/opensc/raw/rawhide/f/opensc-0.26.1-bash-completion.patch",
+      "wanted": "opensc-0.26.1-bash-completion.patch"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "opensc",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.26.1-1",
+    "name": "opensc",
+    "release": "1",
+    "version": "0.26.1"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "opensc.spec",
+    "gost12": "aef7290184942f8f57778c0b8d87ba3ef778ca8ca47d63827dc54a3916d47693",
+    "preprocessed_sha256": "9a04e7042e1474488b7522235fbffb68beb5a5ad7d0b9bfd053d9659e6a498dd",
+    "sha256": "cc2bc39342ff2266eef84828954576b8cdef68a0ae232df5f3ffe564dda9835d"
+  }
+}

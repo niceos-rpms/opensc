@@ -1,0 +1,258 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/OpenSC/OpenSC/wiki"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later AND BSD-3-Clause"
+          }
+        }
+      ],
+      "name": "opensc",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "opensc"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.26.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "cc2bc39342ff2266eef84828954576b8cdef68a0ae232df5f3ffe564dda9835d"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "0864d9d6fdb1d1c5d224aa7e80e9cf2a9b65b9ffe649ff139b514163b341d8a3"
+        }
+      ],
+      "purl": "pkg:rpm/opensc@0.26.1-1",
+      "type": "library",
+      "version": "0.26.1-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f16291a031d86e570394762e9f35eaf2fcbc2337a49910f3feae42d54e1688cb"
+        }
+      ],
+      "name": "opensc-0.26.1.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/OpenSC/OpenSC/releases/download/0.26.1/opensc-0.26.1.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "opensc-0.26.1.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "0dee4b20c6ccae90f01c4b9fc503971f9f963a01a91de3a9da29f9a62a4cbfe1"
+        }
+      ],
+      "name": "opensc.module",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/opensc/raw/rawhide/f/opensc.module"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "opensc.module"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f0046bf447c48441ff3b863d08485e2ad893de85aca9c2d0c49d823c421ce6d4"
+        }
+      ],
+      "name": "opensc-0.19.0-pinpad.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/opensc/raw/rawhide/f/opensc-0.19.0-pinpad.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "opensc-0.19.0-pinpad.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c151459d72305bfe11a18d40ab21c088363fd8744bc70cb89561a5c73ba83265"
+        }
+      ],
+      "name": "opensc-0.22.0-file-cache.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "8"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/opensc/raw/rawhide/f/opensc-0.22.0-file-cache.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "opensc-0.22.0-file-cache.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "79f6235412e930f2c615c1c55c86cf7451455c1465d768a2481109584e8a0ab5"
+        }
+      ],
+      "name": "opensc-0.26.1-compiler.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "9"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/opensc/raw/rawhide/f/opensc-0.26.1-compiler.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "opensc-0.26.1-compiler.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e5db97da427572e778f01fdb440ea08e9b89bd15f707b1d31f32a9349249ee33"
+        }
+      ],
+      "name": "opensc-0.26.1-bash-completion.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "10"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/opensc/raw/rawhide/f/opensc-0.26.1-bash-completion.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "opensc-0.26.1-bash-completion.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/OpenSC/OpenSC/wiki"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later AND BSD-3-Clause"
+          }
+        }
+      ],
+      "name": "opensc",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "opensc"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.26.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "cc2bc39342ff2266eef84828954576b8cdef68a0ae232df5f3ffe564dda9835d"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "0864d9d6fdb1d1c5d224aa7e80e9cf2a9b65b9ffe649ff139b514163b341d8a3"
+        }
+      ],
+      "purl": "pkg:rpm/opensc@0.26.1-1",
+      "type": "library",
+      "version": "0.26.1-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

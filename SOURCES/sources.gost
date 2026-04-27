@@ -1,0 +1,6 @@
+ca499a852be41a193fed451e2819ab2952e9e4da9adce48e4b9838258138055a  opensc-0.19.0-pinpad.patch
+1f9ff982bef3c94ffbb39def7e7c2d49c0b9e30606e7da4e88841bfc672b625b  opensc-0.22.0-file-cache.patch
+17d93b1eee1c5b628fc5e3fe431cd350470f6a35105bb520979cdbe4a7f58007  opensc-0.26.1-bash-completion.patch
+6caf3ce9458c7460ba5fa3c4c2a4519b940578df31c8ae1d81c3d2585c5183f5  opensc-0.26.1-compiler.patch
+687c4a4eb17397f276b11619b3d906d503dffc81e5db530a2aa14941b06aa833  opensc-0.26.1.tar.gz
+dc18cb5d6274c29150b1eca5d755f659cf41c3f0c38fbccdca0dfa22792c26d3  opensc.module
